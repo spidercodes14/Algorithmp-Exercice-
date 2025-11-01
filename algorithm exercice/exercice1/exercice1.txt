@@ -1,0 +1,26 @@
+Exercice 1 :
+Ecrire un algorithme operation qui calcule le somme , la difference, 
+le produit et le division de deux nombres.
+.........................................................................
+..........................................................................
+
+Algorithme     Les_operation
+Variable A, B, s, dif, p, div : Reel 
+Debut :
+Ecrire("Donner le premier nombre");
+Lire(A);
+Ecrire("Donner le deuxieme nombre");
+Lire(B);
+s <--A + B
+dif <-- A - B 
+p <-- A * B 
+div <-- A/B
+Ecrire (A + B "=" , S);
+Ecrire(A - B "=" ,dif);
+Ecrire(A * B "=" , p);
+Si (B==0)
+Ecrire ("Error");
+sinon 
+Ecrire(A / B "=" , div):
+Fin Si
+Fin 

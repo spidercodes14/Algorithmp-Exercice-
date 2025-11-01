@@ -1,0 +1,21 @@
+ Ecrire un programme qui demande a l'utilisateur de taper un
+entier n, puis qui calcule la somme des carrees dea
+n premiers entiers impairs.
+Par exemples, Si n = 5, Les resultat est : 1^2+3^2+5^2+7^2+9^2 =165
+...................................................................
+....................................................................
+Algorithme          La_somme_des_carrees
+Variables           n,i : Entier
+                    S : Reel
+
+Debut
+Ecrire("Entrer un nombre  n");
+Lire (n);
+j <-- 1
+S <--0
+Pour(i <--1 a i<--n)Faire
+S<--S+(j^2)
+i <--i+1
+Fin Pour
+Ecrire("la somme est  : " ,S);
+Fin

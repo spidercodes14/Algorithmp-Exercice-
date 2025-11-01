@@ -1,0 +1,24 @@
+Ecrire un Algorithme qui demander de saisir N entier qu'on stocke dans un
+tableau 'TAB', Ensuite, l'algorithme determine et affiche le MIN des 
+elements du tableau 'TAB' .
+..........................................................................
+..........................................................................
+Algorithme              Min
+Variables : i, N, Min : Entier
+TABLEAU : TAB[N]: Entier
+Debut :
+// Remplissage :
+Pour(i = 0 a i = N)
+Ecrire("Donner l'element de case numero", i+1);
+Lire(TAB[i]);
+i <-- i + 1
+Fin Pour
+Min <--TAB[0]
+Pour(i <-- 1 a i <--N)faire
+Si(Min > TAB[i]) Alors
+Min <-- TAB[i]
+i <-- i+1
+Fin Si
+Fin Pour
+Ecrire("le Min est : ", Min);
+Fin

@@ -1,0 +1,15 @@
+Ecrire un algorithme qui demande un nombre de depart, et qui ensuite affiche les
+dix nombres suivants. Par exemple, si l'utilisateur entre le nombre 17 , le 
+programme affichera les nombres de 18 a 27
+..................................................................................
+Algorithme      Les_dix_nombres_suivantes
+Variables        N, i : Entier
+Debut :
+Ecrire ("Entrer le nombre");
+Lire(N);
+Ecrire("les dix nombres suivants sont :");
+Pour(i=1 a i=10)faire
+Ecrire (N+i);
+i <-- i + 1
+Fin Pour 
+Fin

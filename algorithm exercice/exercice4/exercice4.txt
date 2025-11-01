@@ -1,0 +1,26 @@
+Ecrire un algorithme pour demander a L'utilisateur le nombre
+de photocopies efffectuees et qui affiche la facture 
+correspondante,
+pour les dix premieres photocopies la facture est 0,30dh et 
+les vingt suivantes la facture est 0,25dh et 0,20dh au-dela
+...........................................................
+...........................................................
+
+Algorithme       La_facture
+Variable    N : Entier
+            F : Reel 
+
+Debut :
+Ecrire("Donner le nombre de photocopies ");
+Lire (N);
+Si N<= 10 Alors
+F <-- N * 0.30
+Sinon
+Si (N<=30)Alors
+F <-- 10 * 0.30 +(N-10) * 0.25
+sinon
+F <-- (10 * 0.30) + (20 * 0.25) + (N-30) * 0.20
+Fin Si
+Fin Si
+Ecrire ("La facture de photocopies est :", F);
+Fin

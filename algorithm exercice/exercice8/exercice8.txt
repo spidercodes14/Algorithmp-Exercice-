@@ -1,0 +1,19 @@
+Ecrire un programme qui calcule et affiche la somme :
+S = 1 + 10 + 100+...........+10^n
+..........................................................
+..........................................................
+
+Algorithme      La_somme
+Variables       n,i : Entier
+                S: Reel
+
+Debut :
+Ecrire("saisir le nombre n :");
+Lire(n);
+S <--0
+Pour(i <--0 a i<--n)pas 1 Faire
+S <-- S + (10^i)
+Fin Pour
+Ecrire("La somme est : " ,S)
+Fin
+          

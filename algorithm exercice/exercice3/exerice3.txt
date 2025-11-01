@@ -1,0 +1,16 @@
+Ecrire un algorithme pour calculer la factorielle de nombre 7
+............................................................
+.............................................................
+
+Algorithme   La_factorielle
+Variables N, F, i : Entier
+Debut :
+Ecrire("Donner le nombre pour calculer son factorielle ");
+Lire (N);
+F <-- 1
+Pour (i=1 a i=N)faire
+F <-- F*i
+i <-- i+1
+Fin Pour
+Ecrire("La factorielle est : ", F );
+Fin
